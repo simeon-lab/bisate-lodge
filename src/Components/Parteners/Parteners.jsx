@@ -3,7 +3,7 @@ import './Parteners.css';
 import Adpr from '../../assets/Adpr-image.png';
 import Nesa from '../../assets/Nesa-image.png';
 import Mineduc from '../../assets/mineduc.jpg';
-
+import seemore from '../../assets/seemore.png';
 function Parteners() {
   return (
     <div className='parteners-container'>
@@ -19,6 +19,13 @@ function Parteners() {
         <img src={Adpr} alt="this is the Adpr image" className='adpr-img' />
         <img src={Nesa} alt="this is the nesa parteners" className='nesa-img' />
         <img src={Mineduc} alt="this is the mineduc rwanda" className='mineduc-img' />
+      </div>
+      <div className="seemore-btn">
+        <img src={seemore} alt="see more what our customer says" className="seemore-icon" />
+        <img src={seemore} alt="see more what our customer says" className="seemore-icon" />
+        <img src={seemore} alt="see more what our customer says" className="seemore-icon" />
+        <img src={seemore} alt="see more what our customer says" className="seemore-icon" />
+
       </div>
     </div>
   );

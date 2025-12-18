@@ -11,6 +11,7 @@
     font-size: 40px;
     font-weight: 900;
     color: #111827;
+    margin-left: -65rem;
 }
 
 .partners-text {
@@ -24,18 +25,28 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 2rem;
+    gap: 1rem;
     margin-top: 2rem;
+    margin-left: 5rem;
 }
 
 .adpr-img,
-.nesa-img,
-.mineduc-img {
-    width: 180px;
+.nesa-img{
+    width: 20%;
     height: auto;
     object-fit: contain;
 }
 .mineduc-img {
-    width: 150px;
-    height: 20rem;
+    width: 30%;
+    height: auto;
+    object-fit: contain;
+    margin-left: -5rem;
+}
+.seemore-btn {
+    display: flex;
+    flex-direction: row;      
+    justify-content: center;  
+    align-items: center;      
+    gap: 8px;   
+    margin-top: 1rem;                   
 }
