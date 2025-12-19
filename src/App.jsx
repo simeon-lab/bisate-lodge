@@ -7,6 +7,7 @@ import Ournumbers from './Components/Numbers/Ournumbers'
 import Join from './Components/Join/Join'
 import Testimony from './Components/Testimony/Testimony'
 import Parteners from './Components/Parteners/Parteners'
+import Quetions from './Components/Quetions/Quetions'
 const App = () => {
   return (
     <div>
@@ -19,6 +20,7 @@ const App = () => {
       <Join />
       <Testimony />
       <Parteners />
+      <Quetions />
 
     </div>
   )

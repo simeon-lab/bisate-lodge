@@ -1,0 +1,59 @@
+/* Global layout */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f6f6;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+/* Standard card */
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 20px;
+}
+
+/* Title text */
+.title {
+  margin: 0;
+  color: black;
+}
+
+/* Gradient header card */
+.gradient-card {
+  background: linear-gradient(90deg, #396FED, #7E36C6);
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 0;
+}
+
+.gradient-title {
+  margin: 0;
+  color: white;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+/* Text content card */
+.description-card {
+  background: white;
+  padding: 20px 25px;
+  margin-bottom: 30px;
+  border-radius: 0 0 8px 8px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.text {
+  margin: 0;
+  color: #393939;
+}
