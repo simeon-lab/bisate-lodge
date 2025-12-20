@@ -10,19 +10,19 @@ function Ournumbers() {
       <div className="all-numbers">
       <div className="number-box">
         <h2 className='student-numbers'>520+</h2>
-        <p className='student-text'>Students</p>
+        <p className='student-text'>Learners</p>
         </div>
         <div className="number-box1">
         <h2 className='student-numbers'>500+</h2>
-        <p className='student-text'>Students</p>
+        <p className='student-text'>Trades</p>
         </div>
         <div className="number-box2">
         <h2 className='student-numbers'>550+</h2>
-        <p className='student-text'>Students</p>
+        <p className='student-text'>Courses</p>
         </div>
         <div className="number-box3">
         <h2 className='student-numbers'>520+</h2>
-        <p className='student-text'>Students</p>
+        <p className='student-text'>Educator</p>
         </div>
       </div>
       </div>
